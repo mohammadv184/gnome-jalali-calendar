@@ -171,9 +171,9 @@ function hijackGNOMECalendar(cal) {
             });
 
             // Create tile content
-            const wrapper = new St.BoxLayout({ vertical: true, x_align: Clutter.ActorAlign.FILL, y_align: Clutter.ActorAlign.CENTER, y_expand: true });
+            const wrapper = new St.BoxLayout({ orientation: Clutter.Orientation.VERTICAL, x_align: Clutter.ActorAlign.FILL, y_align: Clutter.ActorAlign.CENTER, y_expand: true });
 
-            const tileBox = new St.BoxLayout({ vertical: true, x_align: Clutter.ActorAlign.FILL, style_class: 'calendar-tile-box' });
+            const tileBox = new St.BoxLayout({ orientation: Clutter.Orientation.VERTICAL, x_align: Clutter.ActorAlign.FILL, style_class: 'calendar-tile-box' });
             
             const mainLabel = new St.Label({
                 text: Jalaali.toPersianDigits(day),
